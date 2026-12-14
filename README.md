@@ -116,8 +116,8 @@ More negative metric values indicate stronger signal-like responses. GW150914 cr
 - The checkpoint contains autoencoder weights; feature calibration and anomaly scoring are performed by the notebook.
 - The Codabench helper exports NPY and CSV predictions; submission packaging and competition compliance have not been verified.
 
-## References and acknowledgments
-
+## AI, References and acknowledgments
+- AI model:Gemini 3.5 Flash/ ChatGPT GPT-6.2. Primarily used for modifying code and organizing results.
 - Raikman, R., et al. (2024). *GWAK: gravitational-wave anomalous knowledge with recurrent autoencoders*. Machine Learning: Science and Technology, 5(2), 025020. [DOI: 10.1088/2632-2153/ad3a31](https://doi.org/10.1088/2632-2153/ad3a31).
 - Original GWAK implementation: [ML4GW/gwak](https://github.com/ML4GW/gwak).
 - Public gravitational-wave data: [Gravitational Wave Open Science Center (GWOSC)](https://gwosc.org/).
